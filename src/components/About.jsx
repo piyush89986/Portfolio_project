@@ -72,9 +72,21 @@ const About = () => {
       </div>
 
       <p ref={paragraphRef} className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]">
-        I'm a skilled software developer with experience in  JavaScript, and expertise in frameworks 
-        like React, Node.js. I'm a quick learner and collaborate closely with clients to create efficient, 
-        scalable, and user-friendly solutions that solve real-world problems. Let's work together to bring your ideas to life!
+        Hello there
+        So I have been here in indore it industry in 2 years
+        Basically I'm a piyush singh tanwar and I had 7 months
+        of internship experience I worked with real word product
+        and 3 company so I know what any company want Im a guy who
+        understands the actual problem and deploy the best solution
+        and l had potential to handle the whole project I know mernstack
+        and worked on real word project on that stack and also AIML
+        things and after that I also know python and genAi that I lerned
+        because I like to work on new things I'm personally thing that
+        is I'm a good researcher as well it helps me to work on that face
+        when I don't know about that field and as an software engineer
+        I'm not stack devieded I'm working on any techstack after learning
+        about them that's all
+        I'm attaching my resume please review it
       </p>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-items-center gap-10">
