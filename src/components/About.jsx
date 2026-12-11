@@ -86,7 +86,6 @@ const About = () => {
         when I don't know about that field and as an software engineer
         I'm not stack devieded I'm working on any techstack after learning
         about them that's all
-        I'm attaching my resume please review it
       </p>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-items-center gap-10">
