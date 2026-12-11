@@ -42,7 +42,7 @@ Core Directives:
     email: "piyush27082006@gmail.com / tanwarpiyushsingh31@gmail.com",
     resumeUrl: "https://drive.google.com/file/d/1JNDUwo1Tu0stzwYIa8wYti_jmC24MzPo/view?usp=drive_link",
     github: "https://github.com/piyush89986",
-    linkedin: "https://www.linkedin.com/in/piyush-singh-tanwar-07a03833b",
+    linkedin: "https://www.linkedin.com/in/piyush89986",
     twitter: "https://x.com/piyushsing91395",
     instagram: "https://www.instagram.com/piyush.singh.tanwar",
     location: "India",
@@ -98,6 +98,7 @@ He is a quick learner who collaborates effectively in cross-functional teams to 
   // 4. WORK EXPERIENCE & INTERNSHIPS
   // --------------------------------------------------------------------------
   experience: [
+    "7 months of internship experience",
     {
       role: "Freelance / Personal Client Developer",
       company: "Client Project",
@@ -124,6 +125,16 @@ He is a quick learner who collaborates effectively in cross-functional teams to 
       role: "Software Developer Intern",
       company: "Shivanski Technologies LLP",
       duration: "Jun 2026 - Aug 2025",
+      highlights: [
+        "Worked on client-facing software applications and implemented core feature requirements.",
+        "Troubleshot technical issues, debugged backend/frontend errors, and improved overall runtime performance.",
+        "Acquired hands-on experience with production development workflows, automated testing, and team collaboration."
+      ]
+    },
+    {
+      role: "Software Developer Intern",
+      company: "ITsoftlab",
+      duration: "nov-2026",
       highlights: [
         "Worked on client-facing software applications and implemented core feature requirements.",
         "Troubleshot technical issues, debugged backend/frontend errors, and improved overall runtime performance.",
@@ -165,9 +176,9 @@ He is a quick learner who collaborates effectively in cross-functional teams to 
       github: "https://github.com/piyush89986/chatapp-Frontend"
     },
     {
-      title: "Weather & Location Tracker",
+      title: "instagram chatbot automation",
       category: "Geo & Real-Time Data",
-      technologies: ["React", "Redux Toolkit", "Leaflet.js", "OpenWeather API"],
+      technologies: ["React", "Redux Toolkit", "Leaflet.js", "OpenWeather API", "PYTHON", "AUTOMATION", "LLM", "RAG", "VECTOREDB"],
       description: "Real-time geographical tracking web application monitoring live weather metrics, interactive maps, and coordinates.",
       github: "https://github.com/piyush89986/Weather-Tracker"
     },

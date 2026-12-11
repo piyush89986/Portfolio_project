@@ -89,7 +89,7 @@ const services = [
     icon: mobile,
   },
   {
-    title: "Data Analyst",
+    title: "Full-stack GenAI Developer",
     icon: backend,
   },
   {
@@ -238,7 +238,7 @@ const experiences = [
     title: "Software Engineer Intern",
     company_name: "ITsoftlab",
     icon: itsoftlab,
-    iconBg: "#383E56",
+    iconBg: "#ffffff",
     date: "Oct 2026",
     points: [
       "Building and enhancing full-stack web applications using modern JavaScript technologies.",

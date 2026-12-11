@@ -21,13 +21,14 @@ const ExperienceCard = ({ experience }) => {
       }}
       contentArrowStyle={{ borderRight: "7px solid  #232631" }}
       date={experience.date}
+      iconClassName="overflow-hidden"
       iconStyle={{ background: experience.iconBg }}
       icon={
-        <div className="flex items-center justify-center w-full h-full overflow-hidden">
+        <div className="flex items-center justify-center w-full h-full overflow-hidden rounded-full">
           <img
             src={experience.icon}
             alt={experience.company_name}
-            className="w-25 h-15 object-contain"
+            className="w-full h-full object-contain"
           />
         </div>
       }
